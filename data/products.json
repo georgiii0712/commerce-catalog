@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 55000,
+    "category": "Electronics",
+    "image": "images/laptop (2) (1).webp"
+  },
+  {
+    "id": 2,
+    "name": "Headphones",
+    "price": 2500,
+    "category": "Headphones",
+    "image": "images/headphones (1) (1) (1).webp"
+  },
+  {
+  "id": 3,
+  "name": "Smart Watch",
+  "price": 5000,
+  "category": "Smart Watches",
+  "image": "images/smartwatch (1) (1).webp"
+}
+]
